@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta i corsi interni, verifica date e disponibilità e registra le proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi programmati con docente, calendario e posti disponibili.",
+      "metrics": [
+        {
+          "label": "Corsi disponibili",
+          "value": "8"
+        },
+        {
+          "label": "Posti totali",
+          "value": "96"
+        },
+        {
+          "label": "Posti ancora liberi",
+          "value": "31"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Veli",
+          "14/05/2026",
+          "6"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Nubi Reni",
+          "15/05/2026",
+          "3"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Vela Miro",
+          "18/05/2026",
+          "8"
+        ],
+        [
+          "Accoglienza e servizi",
+          "Servizi interni",
+          "Ruma Leli",
+          "19/05/2026",
+          "2"
+        ],
+        [
+          "Sicurezza operativa",
+          "Sicurezza",
+          "Timo Neri",
+          "20/05/2026",
+          "5"
+        ],
+        [
+          "Presentazioni efficaci",
+          "Comunicazione",
+          "Lira Veno",
+          "21/05/2026",
+          "4"
+        ],
+        [
+          "Archivi e documenti",
+          "Competenze digitali",
+          "Melu Sori",
+          "22/05/2026",
+          "1"
+        ],
+        [
+          "Collaborazione nei gruppi",
+          "Organizzazione",
+          "Naro Veli",
+          "25/05/2026",
+          "2"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Consulta le sessioni in programma e i rispettivi posti disponibili.",
+      "metrics": [
+        {
+          "label": "Sessioni in calendario",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni a maggio",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "31"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Titolo",
+        "Docente",
+        "Sede interna",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "14/05/2026",
+          "Scrittura chiara",
+          "Lumo Veli",
+          "Aula Lumo",
+          "6"
+        ],
+        [
+          "15/05/2026",
+          "Strumenti per i dati",
+          "Nubi Reni",
+          "Sala Vela",
+          "3"
+        ],
+        [
+          "18/05/2026",
+          "Gestione dei progetti",
+          "Vela Miro",
+          "Aula Nubi",
+          "8"
+        ],
+        [
+          "19/05/2026",
+          "Accoglienza e servizi",
+          "Ruma Leli",
+          "Sala Lumo",
+          "2"
+        ],
+        [
+          "20/05/2026",
+          "Sicurezza operativa",
+          "Timo Neri",
+          "Aula Vela",
+          "5"
+        ],
+        [
+          "21/05/2026",
+          "Presentazioni efficaci",
+          "Lira Veno",
+          "Sala Nubi",
+          "4"
+        ],
+        [
+          "22/05/2026",
+          "Archivi e documenti",
+          "Melu Sori",
+          "Aula Lumo",
+          "1"
+        ],
+        [
+          "25/05/2026",
+          "Collaborazione nei gruppi",
+          "Naro Veli",
+          "Sala Vela",
+          "2"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Titolo",
+        "Docente",
+        "Sede interna",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "proposte-corsi",
+      "title": "Proposte di corsi",
+      "description": "Registra nuove proposte per arricchire il catalogo formativo interno.",
+      "metrics": [
+        {
+          "label": "Proposte raccolte",
+          "value": "8"
+        },
+        {
+          "label": "Aree formative",
+          "value": "4"
+        },
+        {
+          "label": "Proposte per l'estate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo proposto",
+        "Area",
+        "Docente proposto",
+        "Periodo indicativo",
+        "Posti previsti"
+      ],
+      "rows": [
+        [
+          "Introduzione alla facilitazione",
+          "Comunicazione",
+          "Sira Lumo",
+          "Giugno 2026",
+          "12"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "Competenze digitali",
+          "Daro Nubi",
+          "Giugno 2026",
+          "10"
+        ],
+        [
+          "Pianificazione settimanale",
+          "Organizzazione",
+          "Mira Vela",
+          "Giugno 2026",
+          "10"
+        ],
+        [
+          "Accoglienza accessibile",
+          "Servizi interni",
+          "Leni Ruma",
+          "Luglio 2026",
+          "8"
+        ],
+        [
+          "Procedure di sicurezza",
+          "Sicurezza",
+          "Teli Naro",
+          "Luglio 2026",
+          "12"
+        ],
+        [
+          "Scrivere per il web interno",
+          "Comunicazione",
+          "Veno Lira",
+          "Settembre 2026",
+          "10"
+        ],
+        [
+          "Ordine degli archivi digitali",
+          "Competenze digitali",
+          "Sori Melu",
+          "Settembre 2026",
+          "12"
+        ],
+        [
+          "Riunioni collaborative",
+          "Organizzazione",
+          "Miro Tavi",
+          "Settembre 2026",
+          "10"
+        ]
+      ],
+      "form": [
+        "Titolo proposto",
+        "Area",
+        "Docente proposto",
+        "Periodo indicativo",
+        "Posti previsti"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
